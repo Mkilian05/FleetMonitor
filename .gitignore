@@ -1,0 +1,31 @@
+# Ambientes Virtuais (Pasta que contém as bibliotecas instaladas)
+venv/
+env/
+.venv/
+ENV/
+
+# Python (Arquivos compilados e cache)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Django (Banco de dados local e arquivos de mídia)
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Configurações sensíveis (Variáveis de ambiente)
+.env
+.flaskenv
+
+# VS Code e IDEs
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
